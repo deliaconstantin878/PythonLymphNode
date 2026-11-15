@@ -1,0 +1,24 @@
+# Core
+numpy>=1.23,<2.0
+pandas>=1.5
+tqdm>=4.65
+
+# Computer Vision
+opencv-python>=4.8
+pillow>=9.5
+matplotlib>=3.7
+
+# Deep Learning
+torch>=2.0
+torchvision>=0.15
+torchaudio>=2.0
+
+# Segmentation (YOLOv8)
+ultralytics>=8.0
+
+# Geometry / masks
+shapely>=2.0
+pycocotools>=2.0
+
+# Utils
+scipy>=1.9

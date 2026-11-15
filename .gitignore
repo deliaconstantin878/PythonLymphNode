@@ -1,0 +1,50 @@
+# PyCharm and Python
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Medical datasets
+data/
+raw/
+sorted/
+roi/
+
+# Generated results
+outputs/
+outputs_*/
+runs/
+masks/
+overlays/
+single_clean/
+reports/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+*.engine
+
+# Medical images and annotations
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.dcm
+*.npy
+*.npz
+
+# Generated reports
+*.csv
+*.xlsx
+*.xls
+
+# Temporary files
+*.log
+*.tmp
