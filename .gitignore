@@ -48,3 +48,8 @@ reports/
 # Temporary files
 *.log
 *.tmp
+# Allow selected reports
+!/reports/
+!/reports/**/
+!/reports/**/*.csv
+!/reports/**/*.xlsx
